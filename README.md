@@ -44,3 +44,7 @@ O Claude conduz o resto, uma pergunta por vez.
 - Clone só a sua voz, ou a de quem autorizou por escrito.
 - Ative o rótulo de conteúdo gerado por IA da plataforma quando usar voz clonada.
 - Use fotos e materiais de terceiros só com permissão ou licença livre, e com crédito.
+
+## Licença
+
+[MIT](LICENSE): use, modifique e compartilhe, mantendo o aviso de autoria.
